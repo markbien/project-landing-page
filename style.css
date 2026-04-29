@@ -14,7 +14,7 @@ header {
     display: flex;
     justify-content: space-between;
     padding: 16px 48px;
-    background-color: #1F2937;
+    background-color: #1f2937e1;
     color: #E5E7EB;
     font-size: 18px;
 }
@@ -47,7 +47,7 @@ a {
 main {
     display: flex;
     background-color: #1F2937;
-    padding: 24px 48px 72px;
+    padding: 36px 48px 72px;
     gap: 24px;
 }
 
@@ -57,7 +57,7 @@ main {
 }
 
 .left-content > * {
-    margin-bottom: 16px;
+    margin-bottom: 24px;
 }
 
 .left-content h1 {
@@ -71,16 +71,17 @@ main {
     color: #E5E7EB;
 }
 
-.left-content button {
+button {
     background-color: #3882F6;
     color: #E5E7EB;
-    padding: 8px 24px;
+    padding: 12px 36px;
     border-radius: 6px;
     border: 1px solid white;
     cursor: pointer;
+    font-size: 16px;
 }
 
-.left-content button:hover {
+button:hover {
     background-color: #E5E7EB;
     color: #3882F6;
 }
@@ -88,4 +89,91 @@ main {
 .right-content img {
     height: auto;
     width: 100%;
+}
+
+.other-information {
+    padding: 48px;
+    text-align: center;
+}
+
+.other-information h3 {
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.other-information p {
+    font-size: 18px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    padding: 36px;
+}
+
+.card {
+    width: 200px;
+}
+
+.container img {
+    border: 3px solid #3882F6;
+    border-radius: 10px;
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.feedbacks {
+    padding: 48px;
+    background-color: #E5E7EB;
+}
+
+.message {
+    font-size: 36px;
+    color: #1f2937c6;
+    text-align: justify;
+    margin-bottom: 32px;
+    
+}
+
+.author {
+    text-align: right;
+    color: #1F2937;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.call-to-action {
+    padding: 48px;
+    margin: 48px 0;
+}
+
+.cta-container {
+    padding: 48px 32px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 32px;
+    background-color: #3882F6;
+    color: #E5E7EB;
+}
+
+.sign-up-message p {
+    font-size: 16px;
+}
+
+.sign-up-message p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    padding: 24px;
+    text-align: center;
 }
